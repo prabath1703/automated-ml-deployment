@@ -54,4 +54,9 @@ with mlflow.start_run(run_name = "Random Forest"):
     mlflow.log_metric("accuracy", rf_accuracy)
     mlflow.sklearn.log_model(rf, "model")
 
-print("Experiments Logged in MLflow") 
+print("Training started...")
+print(f"Logistic Regression Accuracy: {lr_accuracy}")
+print(f"Random Forest Accuracy: {rf_accuracy}")
+print("Training completed.")
+
+print("Experiments Logged in MLflow")
